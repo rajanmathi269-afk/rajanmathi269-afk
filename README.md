@@ -1,16 +1,26 @@
-## Hi there 👋
+# R. Mathiyarasi
+B.Sc Computer Science Student | Aspiring Software Developer
 
-<!--
-**rajanmathi269-afk/rajanmathi269-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Skills
+* Java
+* C
+* C++
+* SQL
+* Linux
+* Git & GitHub
+* HTML5, CSS3, JavaScript
+* Adobe Photoshop
+* Microsoft Excel
+* Microsoft Word
 
-Here are some ideas to get you started:
+### About Me
+I am a B.Sc Computer Science student interested in software development, technology and learning new skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+#### 💻 Enterprise Employee Leave Management Portal
+A role-based HR Leave Management Web Application featuring Employee leave requests, Manager approval workflows, automated leave balance calculation, and date validation rules.
+
+**Tech Stack:** HTML5 | CSS3 | JavaScript | Git & GitHub
+
+[Live Demo]
+🔗 https://rajanmathi269-afk.github.io/employees-leave-portal/
